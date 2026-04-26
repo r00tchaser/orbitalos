@@ -33,7 +33,7 @@ const ru: SiteDictionary = {
     secondaryCta: "Техническая документация",
     trustCaption: "Созвездия LEO / MEO · операторы наземного сегмента · интеграторы",
     hudTelemetry: "TELEMETRY <10ms",
-    visualCaption: "Интерактивная сцена: точечный глобус, орбиты и потоки данных"
+    visualCaption: "Интерактивная 3D-сцена (Spline): орбита и визуал миссии"
   },
   features: {
     eyebrow: "Возможности",
@@ -178,7 +178,7 @@ const ru: SiteDictionary = {
   footer: {
     tagline:
       "Orbital OS — панель для тех, кто ведёт орбиту как продукт: от сырых пакетов до решений в реальном времени. Проектируем будущее за пределами атмосферы вместе с вашей командой миссий.",
-    copyright: "© 2026 Space-Tech Web Design Agency Case Study",
+    copyright: "© 2026 Qascade.dev Case Study",
     contactsLabel: "Контакты",
     socialsLabel: "Соцсети",
     contacts: [
@@ -222,7 +222,7 @@ const en: SiteDictionary = {
     secondaryCta: "Technical documentation",
     trustCaption: "LEO / MEO constellations · ground-segment operators · systems integrators",
     hudTelemetry: "TELEMETRY <10ms",
-    visualCaption: "Interactive scene: dot globe, orbits, and data paths"
+    visualCaption: "Interactive 3D scene (Spline): orbit and mission visual"
   },
   features: {
     eyebrow: "Features",
@@ -367,7 +367,7 @@ const en: SiteDictionary = {
   footer: {
     tagline:
       "Orbital OS is mission control for teams who run orbit as a product—from raw frames to real-time calls. We design the future beyond the atmosphere with your flight operations crew.",
-    copyright: "© 2026 Space-Tech Web Design Agency Case Study",
+    copyright: "© 2026 Qascade.dev Case Study",
     contactsLabel: "Contact",
     socialsLabel: "Social",
     contacts: [

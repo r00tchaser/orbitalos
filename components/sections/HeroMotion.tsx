@@ -72,7 +72,7 @@ export function HeroMotion({ hero }: HeroMotionProps) {
         </span>
       </motion.div>
       <motion.h1
-        className="max-w-[20ch] text-balance font-semibold leading-[1.08] tracking-tight text-slate-50 [font-size:clamp(2.25rem,5vw,4.5rem)]"
+        className="relative z-10 max-w-[20ch] text-balance font-semibold leading-[1.08] tracking-tight text-slate-50 [font-size:clamp(2.25rem,5vw,4.5rem)]"
         id="hero-heading"
         {...itemBase}
         transition={heroTransition(1, reduced)}

@@ -25,7 +25,10 @@ export function HeroVisualOverlays({ hero, main }: OverlaysProps) {
       <div className="pointer-events-none absolute left-3 top-3 z-[2] font-mono text-[10px] leading-tight tracking-wide text-neon-cyan/90">
         {hero.hudTelemetry}
       </div>
-      <div className="absolute inset-4 z-[1] min-h-0" aria-hidden>
+      <div
+        className="absolute inset-4 z-[1] min-h-[12rem] min-w-0 md:min-h-0"
+        aria-hidden
+      >
         {main}
       </div>
       {hero.visualCaption ? (

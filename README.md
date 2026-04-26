@@ -88,7 +88,7 @@ npm run dev
 ### 6. Footer
 «Orbital OS. Проектируем будущее за пределами атмосферы.»
 Ссылки: Twitter · LinkedIn · GitHub.
-© 2026 Space-Tech Web Design Agency Case Study.
+© 2026 Qascade.dev Case Study.
 
 ---
 
@@ -274,4 +274,4 @@ npm run dev
 
 ---
 
-© 2026 Space-Tech Web Design Agency Case Study.
+© 2026 Qascade.dev Case Study.
